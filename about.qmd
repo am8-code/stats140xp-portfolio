@@ -1,0 +1,80 @@
+---
+title: "A Little About Me"
+page-layout: full
+format:
+  html:
+    title-block-style: none
+---
+
+:::: about-intro
+::: about-copy
+<p class="eyebrow">
+
+A LITTLE ABOUT ME
+
+</p>
+
+# More than just data & deadlines.
+
+I'm a UCLA Data Science & Statistics student who likes building things, staying curious, and saying yes to new experiences.
+:::
+::::
+
+## A few things I love
+
+::: {.about-photo-grid}
+
+::: {.about-photo-card}
+
+![](images/volleyball.jpg)
+
+### Volleyball
+
+Competition, teamwork, and always finding ways to get better.
+
+:::
+
+::: {.about-photo-card}
+
+![](images/travel.jpg)
+
+### Exploring
+
+New places, spontaneous adventures, and getting outside.
+
+:::
+
+::: {.about-photo-card}
+
+![](images/family.jpg)
+
+### Family
+
+My biggest support system.
+
+:::
+
+::: {.about-photo-card}
+
+![](images/friends.jpeg)
+
+### Friends
+
+The people who make every experience better.
+
+:::
+
+::: 
+
+
+## What I'm curious about
+
+::: about-tags
+`AI & Technology` `Entrepreneurship` `Finance` `Sports Analytics` `Product Building`
+:::
+
+::: about-footer
+Always happy to connect, collaborate, or talk about an interesting idea.
+
+[Email me](mailto:anika.malapati@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anika-malapati/) · [GitHub](https://github.com/am8-code)
+:::

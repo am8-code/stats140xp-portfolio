@@ -1,0 +1,73 @@
+---
+title: "experience"
+format: html
+---
+
+
+---
+title: "Experience"
+---
+
+My experiences span technology consulting, data analytics, finance, entrepreneurship, and sports. I've enjoyed working on projects that combine analytical problem-solving with collaboration, leadership, and real-world applications.
+
+[Download My Resume (PDF)](documents/Resume.pdf)
+
+## Professional Experience
+
+### FTI Consulting
+**Incoming Summer Analyst, Technology Division**  
+*Summer 2027*
+
+Looking forward to joining FTI Consulting's Technology division and working on technology-driven solutions to complex business challenges.
+
+### Signature Resources Capital Management
+**Investment Technology Intern**  
+*June 2026 – September 2026*
+
+Worked at the intersection of finance and technology, developing advisor-facing reporting tools and exploring how AI can make financial workflows more effective.
+
+### Wescom Credit Union
+**Information Security Analyst Intern**  
+*June 2025 – September 2025*
+
+Contributed to information security and process automation initiatives, using Python, SharePoint, and Power Automate to improve internal workflows.
+
+### Southwest
+**Network Automation Engineering Intern**  
+*June 2023 – August 2023*
+
+Gained hands-on experience with network automation, Cisco infrastructure, and Python-based data workflows.
+
+## Leadership & Involvement
+
+### UCLA Division I Men's Volleyball
+**Team Manager & Data Analyst**  
+*September 2024 – Present*
+
+Work alongside the men's volleyball program, supporting team operations and using data analytics to help evaluate performance and inform match preparation.
+
+### Bruin Quant Traders
+**Marketing Lead**  
+*September 2025 – Present*
+
+Help build the organization's presence and engage students interested in quantitative trading, financial markets, and prediction markets.
+
+### UCLA Club Beach Volleyball
+**Travel & Tryout Coordinator**  
+*September 2025 – Present*
+
+Compete with the club team while helping coordinate tournament travel, team logistics, and tryouts.
+
+### Bruin Sports Analytics
+**Member**  
+*September 2024 – Present*
+
+Explore the intersection of sports and data through analytical projects and data journalism, including research on the relationship between team height and Volleyball Nations League performance.
+
+## Entrepreneurship
+
+### Source & Stitch
+**Co-Founder**  
+*June 2026 – Present*
+
+Co-founded a B2B apparel sourcing platform designed to make it easier for brands to find and work with manufacturing partners. Currently focused on product development, intelligent manufacturer matching, and simplifying the production process.

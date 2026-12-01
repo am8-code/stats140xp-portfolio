@@ -1,0 +1,266 @@
+/* css styles */
+
+
+/* ===========================
+   GENERAL WEBSITE STYLING
+=========================== */
+
+body {
+  background-color: #f8f6f1;
+  color: #252525;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.8;
+}
+
+/* Main content width */
+
+#quarto-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+main.content {
+  padding-top: 65px;
+  padding-bottom: 80px;
+}
+
+/* ===========================
+   NAVIGATION BAR
+=========================== */
+
+.navbar {
+  background-color: #f8f6f1 !important;
+  border-bottom: 1px solid #e8e3d9;
+  padding: 15px 30px;
+}
+
+.navbar-brand {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.navbar .nav-link {
+  color: #555 !important;
+  font-size: 14px;
+}
+
+.navbar .nav-link:hover {
+  color: #9a7654 !important;
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1 {
+  color: #222;
+  font-family: Georgia, serif;
+  font-size: 58px;
+  font-weight: 400;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #292929;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 400;
+  margin-top: 45px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #292929;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 25px;
+}
+
+/* ===========================
+   PARAGRAPHS AND LINKS
+=========================== */
+
+p {
+  color: #555;
+  font-size: 16px;
+  max-width: 760px;
+}
+
+a {
+  color: #967451;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #604a34;
+  text-decoration: underline;
+}
+
+/* ===========================
+   DIVIDERS
+=========================== */
+
+hr {
+  border: 0;
+  border-top: 1px solid #ded8ce;
+  margin-top: 45px;
+  margin-bottom: 45px;
+}
+
+/* ===========================
+   MOBILE RESPONSIVENESS
+=========================== */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 42px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  main.content {
+    padding: 35px 20px;
+  }
+
+  .navbar {
+    padding: 10px 15px;
+  }
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 30px 0 60px 0;
+}
+
+.intro-text {
+  flex: 1;
+}
+
+.intro-photo {
+  flex: 0 0 280px;
+}
+
+.intro-photo img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .intro {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+
+  .intro-photo {
+    width: 220px;
+    flex: none;
+  }
+}
+
+
+/* ===========================
+   ABOUT PAGE
+=========================== */
+
+.about-intro {
+  margin: 30px 0 55px;
+}
+
+.about-copy {
+  max-width: 750px;
+}
+
+.about-copy h1 {
+  margin-bottom: 15px;
+}
+
+
+/* 2x2 photo grid */
+
+.about-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin: 30px 0 55px;
+}
+
+.about-photo-card {
+  background-color: #eeebe4;
+  border: 1px solid #e2ddd3;
+  border-radius: 12px;
+  padding: 15px;
+  overflow: hidden;
+}
+
+.about-photo-card img {
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 280px !important;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.about-photo-card h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin: 12px 5px 5px;
+}
+
+.about-photo-card p {
+  font-size: 14px;
+  margin: 0 5px 10px;
+}
+
+/* Interests */
+
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0 45px;
+}
+
+.about-tags code {
+  background-color: #eeebe4;
+  border: 1px solid #ded8ce;
+  border-radius: 20px;
+  padding: 9px 15px;
+  color: #604a34;
+  font-size: 14px;
+}
+
+/* Contact section */
+
+.about-footer {
+  background-color: #292929;
+  color: #f8f6f1;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 40px;
+}
+
+.about-footer p {
+  color: #f8f6f1;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .about-photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo-card img {
+    height: 240px !important;
+  }
+}

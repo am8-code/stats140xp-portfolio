@@ -1,0 +1,56 @@
+---
+title: "Education"
+page-layout: full
+format:
+  html:
+    title-block-style: none
+---
+
+<p class="eyebrow">
+
+ACADEMIC BACKGROUND
+
+</p>
+
+::: education-photo
+![](images/ucla.jpg)
+:::
+
+## University of California, Los Angeles
+
+**B.S. Data Science & Statistics & Minor in Data Science Engineering**
+
+Expected Graduation: December 2027
+
+GPA: 3.85
+
+College Honors Scholars Program
+
+------------------------------------------------------------------------
+
+## Relevant Coursework
+
+::::: course-grid
+::: course-card
+### Statistics & Mathematics
+
+-   Statistical Theory
+-   Regression & Linear Models
+-   Optimization
+-   Computational Statistics
+:::
+
+::: course-card
+### Data Science & Technology
+
+-   Data Mining
+-   Data Ethics & AI Fairness
+-   Data Science Engineering
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## Additional Learning
+
+-   **Akuna Capital:** Options 101

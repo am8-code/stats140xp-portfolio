@@ -1,0 +1,58 @@
+---
+title: "Projects"
+format: html
+---
+
+
+
+---
+title: "Projects"
+---
+
+I enjoy building projects that combine data, technology, and business to solve real-world problems. My work spans sports analytics, artificial intelligence, and entrepreneurship.
+
+## UCLA Men's Volleyball Analytics & AI Scouting
+
+Working with UCLA's Division I Men's Volleyball program, I've developed data-driven tools to support match preparation, evaluate team performance, and translate scouting information into actionable insights.
+
+### AI Volleyball Scouting Dashboard
+
+Developed an AI-powered volleyball scouting application using Claude and Streamlit. Built an approximately 1,600-line analysis engine incorporating more than 20 scouting categories to help organize scouting insights and support match preparation.
+
+**[Explore the Volleyball Analytics Scout](https://github.com/am8-code/volleyball-scout)**
+
+### Volleyball Analytics Dashboard
+
+Developed an analytics dashboard to evaluate team performance and identify patterns across matches. The dashboard examines serve speed, placement, consistency, sideout percentage, serving runs, and rotation-level performance.
+
+**[Explore the Volleyball Analytics Dashboard](https://am8-code.github.io/UCLA-Men-s-Volleyball-Dashboard/)**
+
+## VNL Height & Team Performance Analysis
+
+As part of Bruin Sports Analytics, I explored the relationship between team height and performance in the Volleyball Nations League (VNL).
+
+- Collected and analyzed international volleyball team data.
+- Investigated the relationship between average team height and competitive performance.
+- Used statistical analysis and data visualization to communicate findings.
+- Presented analytical insights through data journalism.
+
+**[Read the Full Article](https://www.bruinsportsanalytics.org/journalism/does-height-equal-victory-in-volleyball-analyzing-the-vnl-to-uncover-the-role-of-height-in-team-success)**
+
+## Financial Market Data Anomaly Detection & Quality Scoring
+
+Developed a project focused on identifying anomalies and evaluating the reliability of financial market data.
+
+- Explored methods for detecting unusual patterns and inconsistencies in market data.
+- Developed a framework for assessing data quality and assigning quality scores.
+- Focused on improving data reliability for downstream financial analysis and quantitative applications.
+
+**[Explore the Tick Data Pipeline](https://github.com/am8-code/Tick-Data-Cleaner)**
+
+## Source & Stitch | Co-Founder
+
+Co-founded Source & Stitch, a B2B apparel sourcing platform designed to simplify how brands connect and work with manufacturers.
+
+- Developing a platform that connects apparel brands with vetted manufacturing partners.
+- Exploring intelligent manufacturer matching based on brand and production requirements.
+- Designing workflows for comparing manufacturer bids and managing communication, files, sampling, and production.
+- Leading early-stage product development and exploring opportunities to improve the apparel sourcing process.

@@ -1,0 +1,73 @@
+---
+title: "Anika Malapati | Portfolio"
+page-layout: full
+format:
+  html:
+    title-block-style: none
+---
+
+:::::: intro
+:::: intro-text
+<p class="eyebrow">
+
+DATA SCIENCE · TECHNOLOGY · BUSINESS
+
+</p>
+
+# Hi, I'm Anika!
+
+### UCLA Data Science & Statistics Student
+
+I'm interested in the intersection of data, technology, and business. I enjoy using analytical thinking to solve real-world problems, building meaningful products, and exploring new opportunities.
+
+::: home-links
+[About Me →](about.html)
+
+[Explore My Projects →](projects.html)
+:::
+::::
+
+::: intro-photo
+![](images/Headshot.jpg){alt="Anika Malapati"}
+:::
+::::::
+
+------------------------------------------------------------------------
+
+## What I Do
+
+::::::: interest-grid
+::: interest-card
+### Data & Statistics
+
+Exploring data, statistical modeling, and analytical approaches to understanding complex problems.
+:::
+
+::: interest-card
+### Technology & Innovation
+
+Building tools and exploring how emerging technologies can improve the way people and businesses operate.
+:::
+
+::: interest-card
+### Business & Leadership
+
+Combining analytical thinking with collaboration, entrepreneurship, and real-world problem solving.
+:::
+
+::: interest-card
+### Sports & Performance
+
+Combining my interest in volleyball and competition with data-driven decision-making.
+:::
+:::::::
+
+------------------------------------------------------------------------
+
+## Let's Connect
+
+I'm always open to new ideas, collaborations, and opportunities.
+
+[Email Me](mailto:anika.malapati@gmail.com)
+
+[LinkedIn](https://www.linkedin.com/in/anika-malapati/) · [GitHub](https://github.com/am8-code)
